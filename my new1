@@ -1,0 +1,4 @@
+# هنا تكتب اللكود
+#include<iostream.h>
+x=4 ;
+print x; 
